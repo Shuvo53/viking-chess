@@ -1,0 +1,49 @@
+# settings.py
+
+WINDOW_WIDTH = 1200
+WINDOW_HEIGHT = 900
+GAME_NAME = "VIKINGS CHESS"
+
+# Board geometry
+BOARD_TOP = 150
+BOARD_LEFT = 200
+CELL_WIDTH = 60
+CELL_HEIGHT = 60
+PIECE_RADIUS = 25
+VALID_MOVE_INDICATOR_RADIUS = 12
+
+# Colors
+LIGHT_SQUARE = (240, 217, 181)
+DARK_SQUARE = (181, 136, 99)
+CORNER_SQUARE = (220, 50, 50)
+CENTER_SQUARE = (100, 100, 200)
+
+BG_MAIN = (25, 25, 40)
+BG_PANEL = (40, 40, 55)
+ACCENT_COLOR = (255, 215, 0)
+ACCENT_DARK = (184, 134, 11)
+TEXT_COLOR = (255, 255, 255)
+TEXT_SECONDARY = (200, 200, 200)
+
+BUTTON_NORMAL = (70, 130, 180)
+BUTTON_HOVER = (100, 149, 237)
+BUTTON_CLICK = (65, 105, 225)
+
+# Piece colors (fallback if images missing)
+ATTACKER_PIECE_COLOR = (139, 0, 139)
+DEFENDER_PIECE_COLOR = (240, 240, 240)
+KING_PIECE_COLOR = (255, 215, 0)
+
+# Highlights
+HIGHLIGHT_FROM = (255, 255, 0, 100)
+HIGHLIGHT_TO = (0, 255, 0, 100)
+
+# Sounds (just paths, loading is in utils)
+CLICK_SOUND = "sounds/click_1.wav"
+MOVE_SOUND = "sounds/move_1.mp3"
+KILL_SOUND = "sounds/kill_1.mp3"
+WIN_SOUND = "sounds/win_1.wav"
+LOSE_SOUND = "sounds/lose_1.wav"
+
+# Animation
+ANIMATION_SPEED = 0.15  # seconds per move
